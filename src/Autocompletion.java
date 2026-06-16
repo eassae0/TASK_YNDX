@@ -11,7 +11,7 @@ public class Autocompletion {
         int countOfClicks = 0;
         String[] s = br.readLine().split(" ");
 
-        for (String word : s) { // цикл по всем словам в тексте
+        for (String word : s) {
             int countOfClicksForWord = 0;
 
             for (int j = 0; j < word.length(); j++) { // цикл по кускам текущего слова
