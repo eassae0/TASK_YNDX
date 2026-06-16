@@ -5,15 +5,13 @@ import java.util.HashSet;
 
 public class Autocompletion {
     public static void main(String[] args) throws IOException {
+
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         HashSet<String> setWords = new HashSet<>();
         int countOfClicks = 0;
-        System.out.println("SPASIBO");
         String[] s = br.readLine().split(" ");
-        int n = s.length;
 
-        for (int i = 0; i < n; i++) { // цикл по всем словам в тексте
-            String word = s[i];
+        for (String word : s) { // цикл по всем словам в тексте
             int countOfClicksForWord = 0;
 
             for (int j = 0; j < word.length(); j++) { // цикл по кускам текущего слова
